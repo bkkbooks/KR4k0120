@@ -1,0 +1,36 @@
+canonical_identifier: bkk:krp/KR4k0120/v1
+canonical_location: https://kanripo.org/bkk/KR4k0120/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0120_000.yaml, hash: 'sha256:61aa4e2403366960db84bac56307869f728d71e99d788216a162f75655c37e67'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0120_000.markers.yaml, hash: 'sha256:bc9a266818fa59f189a1a30d1bfce02ddf4ad36fab6ffff0b340cc3ee28d54ce'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0120_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 34084
+  label: ''
+  type: section
+  level: 1
+metadata:
+  title: 鬼谷四友志
+  identifiers:
+    krp: KR4k0120
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0120.xml
+  edition:
+    short: bkk
+hash: sha256:7214a6cf0c7535229ec6a09eb82461f4b7dda4d166b29bedff2c2e3e81496b84
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
